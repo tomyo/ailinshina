@@ -46,7 +46,7 @@
 
 main h1 {
   font-weight: normal;
-  font-size: clamp(2rem, 19vw, 9rem);
+  font-size: clamp(2rem, 19vw, 7rem);
   line-height: 1;
   font-family: "Adlery Pro", var(--font-family-secondary);
 }
@@ -75,7 +75,7 @@ main {
   align-items: center;
   display: flex;
   flex-flow: column nowrap;
-  padding-block: 3rem min(6rem, 14vh);
+  padding-block: 4rem min(6rem, 14vh);
   padding-inline: 0.5em;
   min-height: 100vh;
   min-height: 100svh;
