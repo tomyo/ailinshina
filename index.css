@@ -1,4 +1,10 @@
 @font-face {
+  font-family: "Adlery Pro";
+  font-display: swap;
+  src: url("/assets/fonts/AdleryPro-Title.woff2") format("woff2");
+}
+
+@font-face {
   font-family: "Nothing You Could Do";
   font-style: normal;
   font-weight: normal;
@@ -42,7 +48,7 @@ main h1 {
   font-weight: normal;
   font-size: min(4em, 10vw);
   letter-spacing: 4px;
-  font-family: var(--font-family-secondary);
+  font-family: "Adlery Pro", var(--font-family-secondary);
 }
 
 body {
