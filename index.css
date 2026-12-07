@@ -46,8 +46,8 @@
 
 main h1 {
   font-weight: normal;
-  font-size: min(4em, 10vw);
-  letter-spacing: 4px;
+  font-size: clamp(2rem, 19vw, 9rem);
+  line-height: 1;
   font-family: "Adlery Pro", var(--font-family-secondary);
 }
 
