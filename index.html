@@ -116,7 +116,7 @@
         href="https://ailinsinha.carrd.co"
         target="_blank"
         rel="noopener noreferrer"
-        lang="es"
+        data-l10n-key="singing-sessions"
         >Sesiónes de canto</a
       >
     </nav>
@@ -138,6 +138,7 @@
       const { useL10n } = await import("./lib/i18n/use-l10n.js");
       const [getUILanguage, getPreferredLanguage, translateInto] = useL10n({
         filesPath: "./l10n/",
+        sessionCacheKeyPrefix: "l10n-v2",
       });
       const langSwitcher = document.querySelector("#lang-switcher");
 
